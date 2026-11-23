@@ -18,8 +18,12 @@ Dollars MONO 和 Dollars SAYA 自 v.261110 起支持。
 
 1. 将 Bridge 的文件夹放到一个固定的位置。驱动会从 Bridge 所在的目录加载，安装后如果移动了文件夹，需要重新安装驱动。
 2. 关闭 SteamVR。
-3. 打开 Bridge，点击右上角的「驱动设置」。
+3. 右键点击 DollarsMoCapSteamVRBridge.exe，选择「以管理员身份运行」，然后点击右上角的「驱动设置」。
 4. 根据需要修改设置，点击「安装」。
+
+:::tip 提示
+只有安装和卸载驱动时需要以管理员身份运行 Bridge。安装完成后，日常使用时正常打开即可。
+:::
 
 ![](../../img/steamvr-driver-settings.png)
 
@@ -49,4 +53,4 @@ Dollars MONO 和 Dollars SAYA 自 v.261110 起支持。
 
 ## 卸载
 
-关闭 SteamVR 后，在驱动设置页点击「卸载」。Bridge 会移除该驱动的注册信息，以及由该驱动写入的房间和追踪器设置。其他驱动和设置不受影响。
+关闭 SteamVR，以管理员身份运行 Bridge，然后在驱动设置页点击「卸载」。Bridge 会移除该驱动的注册信息，以及由该驱动写入的房间和追踪器设置。其他驱动和设置不受影响。
