@@ -10,7 +10,7 @@ title: 历史版本
 - 性能提升
 - 若干修正
 
-下载 [v.261012 便携版](https://kilimanjaro.sunnyview.tech/Dollars_MONO_261012.zip) · [v.261012 安装版](https://kilimanjaro.sunnyview.tech/Dollars_MONO_261012_Setup.exe)
+下载 [v.261012 便携版](https://pan.baidu.com/s/1Nf3XQ7OfwOFL-2n6ZZrCZQ?pwd=6bg5) · [v.261012 安装版](https://pan.baidu.com/s/1zogBTuo2lNTLvv3tnRDsfA?pwd=52a8)
 
 ## 2026年09月29日
 - 手部增强
@@ -18,19 +18,19 @@ title: 历史版本
 - 校准倒计时
 - 其他若干修正
 
-下载 [v.260929 便携版](https://kilimanjaro.sunnyview.tech/Dollars_MONO_260929.zip) · [v.260929 安装版](https://kilimanjaro.sunnyview.tech/Dollars_MONO_260929_Setup.exe)
+下载 [v.260929 便携版](https://pan.baidu.com/s/1F1v9zZnIIUSDW8PB8lVDgA?pwd=4xu3) · [v.260929 安装版](https://pan.baidu.com/s/1t73hi1dJdT4MH4tzZexyhw?pwd=js6c)
 
 ## 2026年09月22日
 - 恢复视频模式
 - 若干修正
 
-下载 [v.260922 便携版](https://kilimanjaro.sunnyview.tech/Dollars_MONO_260922.zip) · [v.260922 安装版](https://kilimanjaro.sunnyview.tech/Dollars_MONO_260922_Setup.exe)
+下载 [v.260922 便携版](https://pan.baidu.com/s/1bVoXPBiRfeuYM71cEc96UA?pwd=jcth) · [v.260922 安装版](https://pan.baidu.com/s/1mWlfeQyPaRwq2KLNbty6QA?pwd=5qd8)
 
 ## 2026年09月12日
 - 支持导出兼容 VAM 的 BVH
 - NVIS 更新为全新面捕模型
 
-下载 [v.260912 便携版](https://kilimanjaro.sunnyview.tech/Dollars_MONO_260912.zip) · [v.260912 安装版](https://kilimanjaro.sunnyview.tech/Dollars_MONO_260912_Setup.exe)
+下载 [v.260912 便携版](https://pan.baidu.com/s/1q387KGr8UJcm2tDIWDfW2A?pwd=hktc) · [v.260912 安装版](https://pan.baidu.com/s/1Yt2kV5uyo3aGruOWNy8k9Q?pwd=2typ)
 
 ## 2026年08月28日
 - 提高捕捉质量
@@ -38,42 +38,42 @@ title: 历史版本
 - 移除视频模式
 - 若干修正
 
-下载 [v.260828](https://kilimanjaro.sunnyview.tech/Dollars_MONO_260828.zip)
+下载 [v.260828 便携版](https://pan.baidu.com/s/1V1B959Tz3BQN-LhVoGYs0w?pwd=hqff) · [v.260828 安装版](https://pan.baidu.com/s/1zq8J7nZ0qhk51n6gG7a3dA?pwd=6pcj)
 
 ## 2026年06月23日
 - 提高捕捉质量
 - 支持多人动捕
 - 支持相机旋转
 
-下载 [v.260623](https://kilimanjaro.sunnyview.tech/Dollars_MONO_260623_2.zip)
+下载 [v.260623](https://pan.baidu.com/s/1owmZgfekj_W554ZDFH6KmA?pwd=3z6b)
 
 ## 2026年06月15日
 - 若干修正
 
-下载 [v.260615](https://kilimanjaro.sunnyview.tech/Dollars_MONO_260615.zip)
+下载 [v.260615](https://pan.baidu.com/s/1nb9SnINsCWQcYO5yw2qn6A?pwd=d4gj)
 
 ## 2026年05月15日
 - 改进了界面与交互体验
 
-下载 [v.260515](https://kilimanjaro.sunnyview.tech/Dollars_MONO_260515.zip)
+下载 [v.260515](https://pan.baidu.com/s/1Ey6BTck0Q24KgQr3JIfPeg?pwd=rv9m)
 
 ## 2026年02月12日
 - 文件批处理
 - NVIS 转换为动态库
 - FBX 相关修正
 
-下载 [v.260212](https://kilimanjaro.sunnyview.tech/Dollars_MONO_260212_4.zip)
+下载 [v.260212](https://pan.baidu.com/s/1AxLecLOlmhBfeXDDSrRr-A?pwd=3mfs)
 
 ## 2026年01月27日
 - 设定导出帧率
 - 若干 FBX 相关修正
 
-下载 [v.260127](https://kilimanjaro.sunnyview.tech/Dollars_MONO_260127.zip)
+下载 [v.260127](https://pan.baidu.com/s/1ejfMSo1U8xTGqN23pn6AbA?pwd=e6nd)
 
 ## 2025年12月11日
 - 导出 FBX
 
-下载 [v.251211](https://kilimanjaro.sunnyview.tech/Dollars_MONO_251211_2.zip)
+下载 [v.251211](https://pan.baidu.com/s/1Ktwb8HHN2y_as9Rl8NfPtg?pwd=zcwg)
 
 ## 2025年11月10日
 - 修正超过 20 个摄像头引起的程序崩溃
