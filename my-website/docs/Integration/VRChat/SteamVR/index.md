@@ -1,13 +1,13 @@
 ---
-title: 无头显方式
-slug: /vrchat-steamvr
+title: 虚拟模式
+slug: /vrchat-virtual
 ---
 
 import DocCardList from '@theme/DocCardList';
 
-# 无头显方式
+# 虚拟模式
 
-介绍在没有 VR 设备的情况下使用 VRChat。
+本页介绍如何在没有 VR 设备的情况下使用 VRChat。
 
 下面的视频演示了从安装到全身动捕的完整流程。
 

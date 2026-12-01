@@ -1,61 +1,56 @@
 ---
-sidebar_position: 20
-title: OSC 方式
+sidebar_position: 30
+title: OSC 模式
 slug: /vrchat-osc
 ---
 
-# VRChat 全身动捕
+import FbtCalibration from './_fbt-calibration.md';
 
-:::info 注意
-以下道乐师产品支持 VRChat 全身动捕：
+# OSC 模式
 
-- Dollars DEEP（自 v.240306 起）
+OSC 模式由道乐师通过 OSC 直接将腰部和双脚的位置发送给 VRChat，搭配实体头显和手柄实现全身动捕，无需安装 SteamVR 插件。
+
+:::warning 注意
+OSC 模式和混合模式类似，都是用动捕数据补充实体设备的追踪。不过在混合模式下，我们可以对追踪数据进行更全面的处理和优化，全身动捕更加稳定准确。
+
+因此，在电脑上运行 VRChat 时，推荐优先使用[混合模式](/vrchat-hybrid)。在一体机上独立运行 VRChat 时，再使用 OSC 模式。
 :::
 
 ## 准备
 
-### 道乐师产品端
-
-请启用 VRChat 同步。如有需要，也可以修改 IP 地址和端口。
-
-![](../../img/2024_03_07_14_31_08-Dollars_DEEP.png)
-
 ### VRChat 端
 
-#### 激活 OSC
+1. 长按手柄的菜单键，打开动作菜单（Action Menu）。
 
-打开 Action Menu，然后依次选择 Options > OSC，进入 OSC 设置。
+   ![](../../img/vrchat-osc-1-action-menu.jpg)
 
-![](../../img/osc-option1.png)
+2. 选择 **Options**。
 
-点击 Enabled，启用 OSC。
+   ![](../../img/vrchat-osc-2-options.jpg)
 
-![](../../img/osc-option2.png)
+3. 选择 **OSC**。
 
-不同控制器打开 Action Menu 的方式可能不同，详情请参阅 VRChat 文档：
+   ![](../../img/vrchat-osc-3-osc.jpg)
 
-https://docs.vrchat.com/docs/action-menu
+4. 选择 **Enabled**，打开 OSC。
 
-启用 OSC 后，Quick Menu 中的「Sit/Stand」选项会替换为「Calibrate FBT」。
+   ![](../../img/vrchat-osc-4-enabled.jpg)
 
-![](../../img/osc-option3.png)
+### 道乐师端
 
-#### 切换动捕模式
+在设置的 **传输** 页中开启 **VRChat OSC**，端口保持默认的 9000，并在 **真人身高** 中填写您的身高。追踪器的位置会按这个身高缩放，与您在 VRChat 中的身体对齐。
 
-此外，建议在 Settings 中将 Legacy Calibration 设为 On。
+![](../../img/mono-stream-vrchat-osc.png)
 
-![](../../img/osc-option4.png)
+然后在同一页顶部的 **目标 IP** 中，填写运行 VRChat 的设备 IP。
 
-至此，准备工作完成。
+![](../../img/mono-stream-target-ip.png)
 
-## 校准
+| 目标 IP | 适用的 VRChat 运行方式 |
+| --- | --- |
+| 电脑 IP | 在电脑上运行，包括通过 Steam Link 等方式串流到头显 |
+| 一体机 IP | 在一体机上独立运行 |
 
-在 Dollars DEEP 中完成校准后，点击 Quick Menu 中的「Calibrate FBT」选项。
+## 全身校准
 
-![](../../img/osc1.png)
-
-此时，腰部和腿部位置应会显示追踪器。
-
-![](../../img/osc2.png)
-
-然后向两侧伸展双手，同时扣动左右手柄的扳机，即可完成校准。
+<FbtCalibration />

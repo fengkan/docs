@@ -80,6 +80,22 @@ ShareX 的 screen-capture-recorder 相机，会导致 MONO 异常关闭。建议
 
 关于 OBS 的虚拟摄像头的使用方法，可以参考[使用 OBS 虚拟摄像头作为输入](/Dollars-MONO/virtualcam)。
 
+## 帧率过低{#low-fps}
+
+在配备多块显卡的电脑上，MONO 默认选择显存容量最大的显卡，用于增强手部、NVIS 面捕等推理任务。若帧率明显偏低，可能是当前选中的显卡性能较弱，您可以通过启动参数手动指定使用的显卡。
+
+1. 在 MONO 的安装文件夹中打开 cmd，运行以下命令，查看显卡列表及各自的序号。
+
+   ```bat
+   Dollars_MONO.exe -gpulist
+   ```
+
+2. 用 `-gpu` 加上序号启动 MONO，例如使用 1 号显卡。
+
+   ```bat
+   Dollars_MONO.exe -gpu 1
+   ```
+
 ## 如何利用手机摄像头{#cellphone-cameras}
 
 您首先需要根据您使用的手机，找寻配套软件，将手机画面映射到电脑上。之后通过使用 OBS 的虚拟摄像头，就可将画面进一步传入 Dollars MONO 中。

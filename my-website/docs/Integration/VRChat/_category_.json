@@ -4,6 +4,6 @@
   "link": {
     "type": "generated-index",
     "slug": "/vrchat",
-    "description": "道乐师提供两种在 VRChat 中进行全身动捕的方式。无头显方式是通过道乐师 SteamVR 插件模拟 VR 头显与追踪器，来实现全身动捕。OSC 方式则是通过 OSC 将身体位置发送给 VRChat。"
+    "description": "道乐师提供三种在 VRChat 中进行全身动捕的方式。没有 VR 头显时使用虚拟模式，由道乐师 SteamVR 插件模拟 VR 头显、手柄和追踪器。已有 VR 头显时可以使用混合模式，由插件提供追踪器。OSC 模式则是通过 OSC 将身体位置发送给 VRChat。"
   }
 }
