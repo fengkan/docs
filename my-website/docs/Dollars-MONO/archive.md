@@ -5,6 +5,12 @@ title: 历史版本
 
 # Dollars MONO 历史版本
 
+## 2026年11月10日
+- 支持推送到 SteamVR
+- 支持日语
+
+下载 [v.261110 便携版](https://pan.baidu.com/s/1uAU2tC2q8rrhiHefVt5jvw?pwd=pbm7) · [v.261110 安装版](https://pan.baidu.com/s/1yaWObbZNRuVQ9YV9xjMVlA?pwd=etr8)
+
 ## 2026年10月12日
 - 支持导出 VAM Timeline
 - 性能提升
