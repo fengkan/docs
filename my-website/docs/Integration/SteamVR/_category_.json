@@ -1,9 +1,4 @@
 {
   "label": "SteamVR",
-  "position": 42,
-  "link": {
-    "type": "generated-index",
-    "slug": "/steamvr",
-    "description": "道乐师可通过 SteamVR 提供虚拟头显、手柄和最多八个追踪器，并使用动捕数据驱动它们，从而在 VRChat 等应用中实现全身动捕。"
-  }
+  "position": 42
 }
