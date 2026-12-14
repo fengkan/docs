@@ -28,6 +28,15 @@ Dollars_MONO.exe -batchmode -input "D:\videos\a.mp4" "D:\videos\more" -out "D:\o
 ```
 
 </TabItem>
+<TabItem value="mac" label="macOS 终端">
+
+在终端中运行以下命令。末尾的 `&` 会让命令立即返回，MONO 在后台继续处理。
+
+```bash
+/Applications/Dollars_MONO.app/Contents/MacOS/Dollars_MONO -batchmode -input ~/Movies/a.mp4 -out ~/Documents/out -report ~/Documents/out/report.json -progress ~/Documents/out/progress.txt &
+```
+
+</TabItem>
 <TabItem value="python" label="Python">
 
 ```python
