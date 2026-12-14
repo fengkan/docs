@@ -1,4 +1,5 @@
 ---
+unlisted: true
 sidebar_position: 130
 title: （已过时）智能贴地
 ---

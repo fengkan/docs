@@ -1,4 +1,5 @@
 ---
+unlisted: true
 sidebar_position: 90
 title: （已过时）开始使用
 ---

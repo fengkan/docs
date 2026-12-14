@@ -1,4 +1,5 @@
 ---
+unlisted: true
 sidebar_position: 110
 title: （已过时）动捕容错度
 ---

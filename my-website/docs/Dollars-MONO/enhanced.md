@@ -1,4 +1,5 @@
 ---
+unlisted: true
 sidebar_position: 120
 title: （已过时）增强模式
 ---

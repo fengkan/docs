@@ -1,4 +1,5 @@
 ---
+unlisted: true
 sidebar_position: 100
 title: （已过时）程序设置
 ---
