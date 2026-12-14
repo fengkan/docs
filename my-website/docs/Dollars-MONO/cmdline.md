@@ -69,6 +69,16 @@ echo %errorlevel%
 ```
 
 </TabItem>
+<TabItem value="mac" label="macOS 终端">
+
+在终端中依次运行以下两行命令。终端会等待程序结束，`echo $?` 则会显示退出码。
+
+```bash
+/Applications/Dollars_MONO.app/Contents/MacOS/Dollars_MONO -batchmode -input ~/Movies/a.mp4 -out ~/Documents/out
+echo $?
+```
+
+</TabItem>
 <TabItem value="python" label="Python">
 
 ```python

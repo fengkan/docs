@@ -43,9 +43,9 @@ MONO 当前支持导出为以下格式，
 
 ```C:\Users\[用户名]\AppData\LocalLow\SunnyView\Dollars_MONO\```
 
-- MacOS
+- macOS
 
-```/Users/[用户名]/Library/Application Support/com.SunnyView.Dollars-MONO```
+```/Users/[用户名]/Documents/Dollars MONO```
 
 ### 修改保存位置
 
