@@ -16,7 +16,7 @@ VRChat 的交互为 VR 设备设计。在无 VR 设备的情况下操作，体�
 
 ## 移动与转身
 
-使用以下按键控制 Avatar 移动和转身。
+先点击 VRChat 窗口，让输入焦点位于 VRChat 中，再使用以下按键控制 Avatar 移动和转身。
 
 | 按键 | 说明 |
 | --- | --- |
@@ -26,6 +26,10 @@ VRChat 的交互为 VR 设备设计。在无 VR 设备的情况下操作，体�
 | D | 向右平移 |
 | 逗号（,） | 向左转身 |
 | 句号（.） | 向右转身 |
+
+<video controls width="100%" style={{aspectRatio: '1664 / 964'}}>
+  <source src="/vrchat-move-turn.mp4"/>
+</video>
 
 ## 菜单
 
